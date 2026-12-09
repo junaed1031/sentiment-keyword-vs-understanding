@@ -30,13 +30,13 @@ Sentiment models reach 85-88% accuracy on IMDB, but do they understand language 
 
 ### Challenge set (accuracy per category)
 
-| Model | simple_pos | simple_neg | negation_pos | negation_neg | contrast | intensity |
-|---|---|---|---|---|---|---|
-| ANN (unmasked) | 1.000 | 0.000 | 1.000 | 0.000 | 0.500 | 0.500 |
-| LSTM | 0.938 | 1.000 | 0.000 | 0.203 | 0.575 | 0.931 |
-| GRU | 1.000 | 0.969 | 0.000 | 0.000 | 0.725 | 0.956 |
-| BiLSTM | 0.703 | 1.000 | 0.000 | 0.516 | 0.575 | 0.838 |
-| ANN_masked | 0.938 | 1.000 | 0.000 | 0.281 | 0.500 | 0.913 |
+| Model | simple_pos | simple_neg | negation_pos | negation_neg | contrast | intensity | negation_negative |
+|---|---|---|---|---|---|---|---|
+| ANN (unmasked) | 1.000 | 0.000 | 1.000 | 0.000 | 0.500 | 0.500 | 0.000 |
+| LSTM | 0.938 | 1.000 | 0.000 | 0.203 | 0.575 | 0.931 | 0.203 |
+| GRU | 1.000 | 0.969 | 0.000 | 0.000 | 0.725 | 0.956 | 0.000 |
+| BiLSTM | 0.703 | 1.000 | 0.000 | 0.516 | 0.575 | 0.838 | 0.515 |
+| ANN_masked | 0.938 | 1.000 | 0.000 | 0.281 | 0.500 | 0.913 | 0.281 |
 
 ### Key findings
 
