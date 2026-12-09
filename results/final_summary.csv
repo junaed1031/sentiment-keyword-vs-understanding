@@ -1,0 +1,6 @@
+Model,Parameters,IMDB Test Acc,IMDB Test F1,Challenge_contrast,Challenge_intensity,Challenge_negation_negative,Challenge_negation_positive,Challenge_simple_negative,Challenge_simple_positive
+ANN,644225,0.8695,0.8732,0.5,0.5,0.0,1.0,0.0,1.0
+LSTM,673089,0.8416,0.8241,0.575,0.93125,0.203125,0.0,1.0,0.9375
+GRU,665025,0.8504,0.8481,0.725,0.95625,0.0,0.0,0.96875,1.0
+BiLSTM,706177,0.8494,0.8342,0.575,0.8375,0.515625,0.0,1.0,0.703125
+ANN_masked,644225,0.87688,0.8752431906614786,0.5,0.9125,0.28125,0.0,1.0,0.9375

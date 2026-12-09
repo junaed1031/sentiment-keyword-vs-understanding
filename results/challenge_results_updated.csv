@@ -1,0 +1,6 @@
+model,negation_positive,contrast,simple_negative,simple_positive,intensity,negation_negative
+ANN,1.0,0.5,0.0,1.0,0.5,0.0
+LSTM,0.0,0.575,1.0,0.9375,0.93125,0.203125
+GRU,0.0,0.725,0.96875,1.0,0.95625,0.0
+BiLSTM,0.0,0.575,1.0,0.703125,0.8375,0.515625
+ANN_masked,0.0,0.5,1.0,0.9375,0.9125,0.28125

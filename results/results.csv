@@ -1,0 +1,5 @@
+model,number of parameters,training time (seconds),test accuracy,test F1
+ANN,644225,15.57,0.8695,0.8732
+LSTM,673089,12.19,0.8416,0.8241
+GRU,665025,14.99,0.8504,0.8481
+BiLSTM,706177,18.8,0.8494,0.8342
