@@ -1,0 +1,6 @@
+{
+    "num_words": 10000,
+    "maxlen": 200,
+    "padding": "pre",
+    "truncating": "pre"
+}
