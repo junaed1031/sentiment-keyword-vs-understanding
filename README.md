@@ -1,3 +1,10 @@
+## 🚀 Live Demo
+
+Explore our application here:
+
+[🌐 Sentiment: Keyword vs Understanding](https://sentiment-keyword-vs-understanding.streamlit.app/)
+
+
 # Do Sentiment Models Understand or Just Match Keywords?
 
 A behavioral study of ANN, LSTM, GRU and BiLSTM sentiment classifiers on IMDB movie reviews, with a custom challenge set (negation, contrast, intensity) and word-level explanations.
